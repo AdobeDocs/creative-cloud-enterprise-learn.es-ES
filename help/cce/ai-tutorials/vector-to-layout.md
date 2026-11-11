@@ -14,4 +14,4 @@ ht-degree: 0%
 
 Los archivos listos para imprimir significan mucho para llevar un seguimiento de: vínculos, sangrados, fuentes y texto desbordado. Obtenga información sobre cómo comprobar un diseño de impresión en busca de sangrado, texto desbordado y fuentes o vínculos no disponibles, y obtenga soluciones, consultando al Asistente de IA en InDesign. Luego verifique en las comprobaciones y empaquete todo para la entrega.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508161?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3508182?captions=spa&quality=12&learn=on&hidetitle=true)

@@ -16,4 +16,4 @@ A tu equipo le encanta la foto, pero no es la forma correcta. Aprende a ampliar 
 
 En este tutorial, aprende a usar Expansión generativa y Relleno generativo para ampliar una escena y mostrar a una persona bloqueada. Después, aprende a restaurar los píxeles originales donde los necesites con una máscara de capa.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508142?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3508164?captions=spa&quality=12&learn=on&hidetitle=true)
