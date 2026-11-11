@@ -5,9 +5,9 @@ feature: Image Editing, Gen AI
 role: User
 level: Intermediate
 jira: KT-23021
-source-git-commit: 055ac3bad810a31a979a88d730e044dcda3241b7
+source-git-commit: a6486cb4cee2b1de98ecabfe23a80ceb95b378f9
 workflow-type: tm+mt
-source-wordcount: '353'
+source-wordcount: '382'
 ht-degree: 0%
 ---
 # Tutoriales de IA de Creative Cloud para empresas
@@ -149,14 +149,19 @@ Explora tutoriales que pueden ayudarte a descubrir ideas, crear contenido y agil
       <img alt="Llega a tu montaje inicial más rápido" src="../../assets/rough-cut.png" />
    </a>
     <div>
-   <a href="rough-cut.m"><strong>Llega a tu montaje inicial más rápido</strong></a>
+   <a href="rough-cut.md"><strong>Llega a tu montaje inicial más rápido</strong></a>
     </div>
     <em>Aprende a crear un montaje inicial a partir de entrevistas y material adicional más rápido en Premiere Rush, sin pasar por todos los clips</em>
     <br>
   </td>
   <td>
-    <img alt="Separador" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="match-color.md">
+      <img alt="Coincidencia de color entre tomas, sin necesidad de ruedas de color" src="../../assets/match-color.png" />
+   </a>
     <div>
+   <a href="match-color.md"><strong>Hacer coincidir el color entre tomas, no se requieren ruedas de color</strong></a>
+    </div>
+    <em>Aprende a hacer que las tomas iluminadas de forma diferente parezcan pertenecer a la misma edición</em>
     <br>
   </td>
   <td>
