@@ -14,4 +14,4 @@ ht-degree: 0%
 
 Aprende a convertir un boceto en borrador en una ilustración vectorial editable en Illustrator sin crear todas las formas a mano. Descubre cómo Concept to Vector interpreta un boceto de montaña, cómo limpiar el resultado con la herramienta Selección directa y cómo Generative Recolor te ayuda a explorar las opciones de color para una campaña publicitaria al aire libre, todo ello manteniendo un control total sobre el diseño.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508126?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3508134?captions=spa&quality=12&learn=on&hidetitle=true)
