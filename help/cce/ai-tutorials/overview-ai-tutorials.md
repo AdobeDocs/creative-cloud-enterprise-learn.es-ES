@@ -5,9 +5,9 @@ feature: Image Editing, Gen AI
 role: User
 level: Intermediate
 jira: KT-23021
-source-git-commit: a6486cb4cee2b1de98ecabfe23a80ceb95b378f9
+source-git-commit: 230e8dcc3d293a7d9e3382b3604dda7466c6d739
 workflow-type: tm+mt
-source-wordcount: '382'
+source-wordcount: '412'
 ht-degree: 0%
 ---
 # Tutoriales de IA de Creative Cloud para empresas
@@ -164,12 +164,18 @@ Explora tutoriales que pueden ayudarte a descubrir ideas, crear contenido y agil
     <em>Aprende a hacer que las tomas iluminadas de forma diferente parezcan pertenecer a la misma edición</em>
     <br>
   </td>
-  <td>
-    <img alt="Separador" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+ <td>
+   <a href="pull-noise.md">
+      <img alt="Novedad en Adobe Premiere: Separa el diálogo, el ambiente y el ruido" src="../../assets/pull-noise.png" />
+   </a>
     <div>
+   <a href="pull-noise.md"><strong>Novedad en Adobe Premiere: Separa el diálogo, el ambiente y el ruido</strong></a>
+    </div>
+    <em>Aprende a rescatar el diálogo separando el audio</em>
     <br>
   </td>
 </tr>
 </table>
+
 
 
