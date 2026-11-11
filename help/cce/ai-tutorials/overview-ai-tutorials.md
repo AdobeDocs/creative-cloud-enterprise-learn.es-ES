@@ -5,9 +5,9 @@ feature: Image Editing, Gen AI
 role: User
 level: Intermediate
 jira: KT-23021
-source-git-commit: 008d64be8a58330f687edf18aae398b506e13ca2
+source-git-commit: a73cdb356c783a0c3bdc6d53fb458cc9934ac044
 workflow-type: tm+mt
-source-wordcount: '329'
+source-wordcount: '480'
 ht-degree: 0%
 ---
 # Tutoriales de IA de Creative Cloud para empresas
@@ -39,13 +39,23 @@ Explora tutoriales que pueden ayudarte a descubrir ideas, crear contenido y agil
     <br>
   </td>
   <td>
-    <img alt="Separador" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="sketch-to-clean.md">
+      <img alt="De boceto a vector limpio y editable" src="../../assets/sketch.png" />
+   </a>
     <div>
+   <a href="sketch-to-clean.md"><strong>De boceto a vector limpio y editable</strong></a>
+    </div>
+    <em>Aprende a convertir un boceto en borrador en una ilustración vectorial editable en Illustrator</em>
     <br>
   </td>
   <td>
-    <img alt="Separador" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="vector-to-layout.md">
+      <img alt="Mover ilustraciones vectoriales a un diseño de InDesign y empaquetarlas para su entrega" src="../../assets/package.png" />
+   </a>
     <div>
+   <a href="vector-to-layout.md"><strong>Mover ilustraciones vectoriales a un diseño de InDesign y empaquetarlas para su entrega</strong></a>
+    </div>
+    <em>Aprende a comprobar un diseño de impresión preguntándole al Asistente de inteligencia artificial en InDesign</em>
     <br>
   </td>
 </tr>
@@ -113,8 +123,13 @@ Explora tutoriales que pueden ayudarte a descubrir ideas, crear contenido y agil
     <br>
   </td>
   <td>
-    <img alt="Separador" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="adapt.md">
+      <img alt="Limpia y adapta una imagen con herramientas generativas" src="../../assets/adapt.png" />
+   </a>
     <div>
+   <a href="adapt.md"><strong>Limpia y adapta una imagen con herramientas generativas</strong></a>
+    </div>
+    <em>Aprende a usar la extensión de expansión y de relleno generativo para mejorar tus ideas</em>
     <br>
   </td>
   <td>
@@ -144,22 +159,33 @@ Explora tutoriales que pueden ayudarte a descubrir ideas, crear contenido y agil
       <img alt="Llega a tu montaje inicial más rápido" src="../../assets/rough-cut.png" />
    </a>
     <div>
-   <a href="rough-cut.m"><strong>Llega a tu montaje inicial más rápido</strong></a>
+   <a href="rough-cut.md"><strong>Llega a tu montaje inicial más rápido</strong></a>
     </div>
     <em>Aprende a crear un montaje inicial a partir de entrevistas y material adicional más rápido en Premiere Rush, sin pasar por todos los clips</em>
     <br>
   </td>
   <td>
-    <img alt="Separador" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="match-color.md">
+      <img alt="Coincidencia de color entre tomas, sin necesidad de ruedas de color" src="../../assets/match-color.png" />
+   </a>
     <div>
+   <a href="match-color.md"><strong>Hacer coincidir el color entre tomas, no se requieren ruedas de color</strong></a>
+    </div>
+    <em>Aprende a hacer que las tomas iluminadas de forma diferente parezcan pertenecer a la misma edición</em>
     <br>
   </td>
-  <td>
-    <img alt="Separador" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+ <td>
+   <a href="pull-noise.md">
+      <img alt="Novedad en Adobe Premiere: Separa el diálogo, el ambiente y el ruido" src="../../assets/pull-noise.png" />
+   </a>
     <div>
+   <a href="pull-noise.md"><strong>Novedad en Adobe Premiere: Separa el diálogo, el ambiente y el ruido</strong></a>
+    </div>
+    <em>Aprende a rescatar el diálogo separando el audio</em>
     <br>
   </td>
 </tr>
 </table>
+
 
 

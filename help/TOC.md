@@ -9,9 +9,9 @@ role: User
 type: Tutorial
 auto-video-transcripts: true
 nudge: true
-source-git-commit: dac9b2dca8056ae4ef125af7d46624437f414114
+source-git-commit: a73cdb356c783a0c3bdc6d53fb458cc9934ac044
 workflow-type: tm+mt
-source-wordcount: '976'
+source-wordcount: '1021'
 ht-degree: 3%
 ---
 
@@ -24,12 +24,17 @@ ht-degree: 3%
     + [Información general](cce/ai-tutorials/overview-ai-tutorials.md)
     + [Convierte ilustraciones vectoriales planas a cualquier ángulo, sin necesidad de volver a dibujarlas](cce/ai-tutorials/turn-flat-vector-art.md)
     + [Patrones vectoriales perfectos en minutos, no en horas](cce/ai-tutorials/seamless-vector.md)
+    + [De boceto a vector limpio y editable](cce/ai-tutorials/sketch-to-clean.md)
     + [20 direcciones de un breve, antes del almuerzo](cce/ai-tutorials/one-brief.md)
     + [Del guion gráfico al resumen: Explora las indicaciones para el vídeo antes de la producción](cce/ai-tutorials/brief-to-storyboard.md)
     + [Retoca más rápido y conserva tus píxeles originales](cce/ai-tutorials/retouch-faster.md)
     + [Crea ajustes preestablecidos para lograr un color uniforme en toda la sesión](cce/ai-tutorials/build-presets.md)
+    + [Limpia y adapta una imagen con herramientas generativas](cce/ai-tutorials/adapt.md)
+    + [Mover ilustraciones vectoriales a un diseño de InDesign y empaquetarlas para su entrega](cce/ai-tutorials/vector-to-layout.md)
     + [Rellena los huecos del corte: Material de archivo adicional, audio y clips que finalizan demasiado pronto](cce/ai-tutorials/fill-gaps.md)
     + [Llega a tu montaje inicial más rápido](cce/ai-tutorials/rough-cut.md)
+    + [Coincidencia de color entre tomas, sin necesidad de ruedas de color](cce/ai-tutorials/match-color.md)
+    + [Novedad en Adobe Premiere: Separa el diálogo, el ambiente y el ruido](cce/ai-tutorials/pull-noise.md)
   + Tutoriales {#ccetutorials}
     + [Acrobat para creadores de contenido](cce/acrobat-content-creators.md)
     + [Mejorar los flujos de trabajo de CC con CC Libraries](cce/cc-workflows-cc-libraries.md)
