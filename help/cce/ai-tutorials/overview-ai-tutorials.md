@@ -5,9 +5,9 @@ feature: Image Editing, Gen AI
 role: User
 level: Intermediate
 jira: KT-23021
-source-git-commit: 013ef02968a0b1319d001476d8594099798f55cd
+source-git-commit: a73cdb356c783a0c3bdc6d53fb458cc9934ac044
 workflow-type: tm+mt
-source-wordcount: '443'
+source-wordcount: '480'
 ht-degree: 0%
 ---
 # Tutoriales de IA de Creative Cloud para empresas
@@ -49,8 +49,13 @@ Explora tutoriales que pueden ayudarte a descubrir ideas, crear contenido y agil
     <br>
   </td>
   <td>
-    <img alt="Separador" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="vector-to-layout.md">
+      <img alt="Mover ilustraciones vectoriales a un diseño de InDesign y empaquetarlas para su entrega" src="../../assets/package.png" />
+   </a>
     <div>
+   <a href="vector-to-layout.md"><strong>Mover ilustraciones vectoriales a un diseño de InDesign y empaquetarlas para su entrega</strong></a>
+    </div>
+    <em>Aprende a comprobar un diseño de impresión preguntándole al Asistente de inteligencia artificial en InDesign</em>
     <br>
   </td>
 </tr>

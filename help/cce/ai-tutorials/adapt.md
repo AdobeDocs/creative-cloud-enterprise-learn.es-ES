@@ -1,17 +1,19 @@
 ---
-title: Retocar más rápido y mantener los píxeles originales
-description: Aprende a añadir sombras naturales a una foto de producto en Photoshop sin alterar los píxeles originales
+title: Limpiar y adaptar una imagen con herramientas generativas
+description: Aprenda a utilizar Expansión generativa y Extensión de relleno generativo
 feature: Image Editing, Gen AI
 role: User
 level: Intermediate
 jira: KT-23110
-source-git-commit: 013ef02968a0b1319d001476d8594099798f55cd
+source-git-commit: a73cdb356c783a0c3bdc6d53fb458cc9934ac044
 workflow-type: tm+mt
-source-wordcount: '91'
+source-wordcount: '100'
 ht-degree: 0%
 ---
 # Limpia y adapta una imagen con herramientas generativas
 
-¿Necesitas que las instantáneas de tus productos coincidan sin alterar la foto original? Aprende a añadir sombras naturales a una foto de producto en Photoshop mientras mantienes intactos los píxeles originales. Descubre cómo Harmonize genera opciones de sombras y luego aplica pintura sobre una máscara de capa para mostrar la foto original que hay debajo. El resultado coincide con el estilo de tu marca y se puede editar por completo.
+A tu equipo le encanta la foto, pero no es la forma correcta. Aprende a ampliar la escena, ajustar el fondo y fusionar tus ediciones con la imagen original en Photoshop para mantener la emoción de la toma.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508164?captions=spa&quality=12&learn=on&hidetitle=true)
+En este tutorial, aprende a usar Expansión generativa y Relleno generativo para ampliar una escena y mostrar a una persona bloqueada. Después, aprende a restaurar los píxeles originales donde los necesites con una máscara de capa.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3508142?quality=12&learn=on&hidetitle=true)
