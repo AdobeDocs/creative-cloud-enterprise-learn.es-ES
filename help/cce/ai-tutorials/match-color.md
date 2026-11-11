@@ -14,4 +14,4 @@ ht-degree: 0%
 
 Aprenda a hacer que las tomas con distinta iluminación tengan el mismo aspecto que si pertenecieran a la misma edición, utilizando el modo Color en Premiere Pro. Descubre cómo equilibrar una toma, copiar esa nota en clips similares y perfeccionar un color específico, como el azul de un grupo, para que la edición sea coherente de corte a corte.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508128?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3508154?captions=spa&quality=12&learn=on&hidetitle=true)
