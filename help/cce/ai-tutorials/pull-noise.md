@@ -14,4 +14,4 @@ ht-degree: 0%
 
 Esa entrevista en la azotea es difícil de oír. No tienes por qué cortarlo. Aprenda a rescatar el audio de la entrevista grabado con el viento con las herramientas mejoradas con IA en el panel Sonido esencial de Premiere. Lleva la voz hacia delante y reduce el ruido de fondo, mejora la pista de voz y termina tu edición con el clip que tengas.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508131?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3508145?captions=spa&quality=12&learn=on&hidetitle=true)
