@@ -5,9 +5,9 @@ feature: Image Editing, Gen AI
 role: User
 level: Intermediate
 jira: KT-23021
-source-git-commit: 230e8dcc3d293a7d9e3382b3604dda7466c6d739
+source-git-commit: 013ef02968a0b1319d001476d8594099798f55cd
 workflow-type: tm+mt
-source-wordcount: '412'
+source-wordcount: '443'
 ht-degree: 0%
 ---
 # Tutoriales de IA de Creative Cloud para empresas
@@ -118,8 +118,13 @@ Explora tutoriales que pueden ayudarte a descubrir ideas, crear contenido y agil
     <br>
   </td>
   <td>
-    <img alt="Separador" src="../../assets/acrobat_PDF_whitespacer_96.png" />
+   <a href="adapt.md">
+      <img alt="Limpia y adapta una imagen con herramientas generativas" src="../../assets/adapt.png" />
+   </a>
     <div>
+   <a href="adapt.md"><strong>Limpia y adapta una imagen con herramientas generativas</strong></a>
+    </div>
+    <em>Aprende a usar la extensión de expansión y de relleno generativo para mejorar tus ideas</em>
     <br>
   </td>
   <td>
