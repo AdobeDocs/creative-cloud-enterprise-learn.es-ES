@@ -35,4 +35,4 @@ ht-degree: 0%
 
 Diseña y visualiza tus diseños personalizados con plantillas de empaquetado realistas del Adobe [!DNL Stock] .
 
->[!VIDEO](https://video.tv.adobe.com/v/331823?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509343?captions=spa&hidetitle=true)

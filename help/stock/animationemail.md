@@ -35,4 +35,4 @@ ht-degree: 0%
 
 Capacita a tus correos electrónicos con la animación de stop-action con Adobe [!DNL Stock] y Photoshop.
 
->[!VIDEO](https://video.tv.adobe.com/v/331838?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509478?captions=spa&hidetitle=true)

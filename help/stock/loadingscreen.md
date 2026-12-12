@@ -32,4 +32,4 @@ ht-degree: 0%
 
 Personalice ilustraciones vectoriales del Adobe [!DNL Stock] para crear una escalofriante animación de pantalla de carga para una aplicación móvil.
 
->[!VIDEO](https://video.tv.adobe.com/v/331814?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509415?captions=spa&hidetitle=true)

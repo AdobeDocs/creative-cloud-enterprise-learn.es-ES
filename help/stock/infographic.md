@@ -30,4 +30,4 @@ ht-degree: 0%
 
 Combina una variedad de activos del Adobe [!DNL Stock] para comunicar directrices en forma de infografías visualmente atractivas.
 
->[!VIDEO](https://video.tv.adobe.com/v/331811?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509499?captions=spa&hidetitle=true)

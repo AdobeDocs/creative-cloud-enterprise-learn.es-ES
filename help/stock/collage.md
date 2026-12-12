@@ -32,4 +32,4 @@ ht-degree: 0%
 
 Crea carteles que llamen la atención. Encuentra imágenes relevantes en el Adobe [!DNL Stock] y diseña un collage en Adobe Illustrator que incluya un efecto 3D llamativo.
 
->[!VIDEO](https://video.tv.adobe.com/v/331805?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509289?captions=spa&hidetitle=true)
