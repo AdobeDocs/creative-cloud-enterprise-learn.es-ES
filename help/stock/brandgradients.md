@@ -30,4 +30,4 @@ ht-degree: 0%
 
 Añada animación a los gráficos del boletín con vectores editables para el Adobe [!DNL Stock].
 
->[!VIDEO](https://video.tv.adobe.com/v/331809?hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509406?captions=spa&hidetitle=true)
